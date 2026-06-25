@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Data & models (large binary files)
+data/
+results/
+references/
+hf_cache/
+*.flac
+*.wav
+*.mp3
+*.safetensors
+*.bin
+*.gguf
+*.iso
+
+# Logs & temp
+*.log
+*.tmp
+tmp/
+
+# Credentials
+.env
+*.env
